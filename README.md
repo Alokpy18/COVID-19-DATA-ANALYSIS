@@ -61,9 +61,11 @@ Columns added during cleaning: `Year`, `Month`, `Month_Name`, `Quarter`, `Negati
 
 
 ### Excel dashboard
+
     <img width="485" height="285" alt="Screenshot 2026-12-09 103406" src="https://github.com/user-attachments/assets/3c576f6f-3794-4eaf-8128-db596df16c81" />
 
 ### Power BI dashboard
+
     <img width="610" height="344" alt="Screenshot 2026-12-02 205038" src="https://github.com/user-attachments/assets/1b1decec-fe2c-402c-893c-61c4add3f31b" />
 
 
